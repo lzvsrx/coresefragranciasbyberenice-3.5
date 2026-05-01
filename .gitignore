@@ -1,0 +1,17 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+
+# Local IDE / OS
+.vs/
+.DS_Store
+
+# Streamlit local cache/config
+.streamlit/
+
+# Banco local
+store.db
+
+# Virtual envs
+.venv/
+venv/
